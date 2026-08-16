@@ -1,0 +1,27 @@
+{
+  "name": "testing-exercise",
+  "version": "1.0.0",
+  "description": "This project is used to demonstrate the basic knowledge of testing and ESM in JavaScript.",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "NODE_OPTIONS=--experimental-vm-modules jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AR-0508/Testing-Exercise.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/AR-0508/Testing-Exercise/issues"
+  },
+  "homepage": "https://github.com/AR-0508/Testing-Exercise#readme",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
